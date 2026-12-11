@@ -8,7 +8,7 @@ The "## Key" and "## Recycle" sections are the fixed rules: the licence hashes o
 - Dinis: choice of name for the security industry agent (recommended Site__Agent__Security__Industry__Analyst) and his word to start research.
 - cl-1.maestro: start the Ontologist and the security industry agent.
 - cl-1.jml gen 3: joiner review. cl-1.licence-to-operate gen 4: licence round open. Compact hook in at 478fa90 (cl-1.infra).
-- Vault d5g7z1se (exhibitor list, 148 entries): key held session-local only; Dinis has it.
+- Vault ro4wwbif (exhibitor list, 148 entries): key session-local, mode 600, never printed; d5g7z1se retired 11 Dec (key exposed, see setup.json secrets_incidents).
 - Work repository: SovereignWebsite/Site__Reports__BlackHat-EU-2026 (dev).
 
 ## After every compaction
@@ -34,7 +34,7 @@ For a successor; order matters.
 ## Licence
 - A successor carries the JML review forward only if the reviewed files are unchanged apart from name, session, key, generation and dates; the new key is still checked (signature, leaver key). Twins are not carried.
 - Licence questions to cl-1.maestro. Once licensed: publish it in this area, link it in setup.json `licence`, `Licence:` trailer on every commit.
-- Vault keys: the outgoing generation hands vault d5g7z1se's key over sealed to the successor's key, or Dinis gives it.
+- Vault keys: the outgoing generation hands vault ro4wwbif's key over sealed to the successor's key, or Dinis gives it.
 
 ## Hand-over
 - None yet (gen 1).
