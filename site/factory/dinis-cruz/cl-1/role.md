@@ -24,4 +24,4 @@ Instructs: only Dinis Cruz, in this session (session_018yvwtM9k7WBNmaxb9wcPKs). 
 
 **Recycle:** no new generation of myself before 600k context_usage (maestros 700k); the home's SessionStart compact hook reloads my state after each compaction. Dinis works in this session, so I let compaction happen instead of recycling.
 
-Reports to cl-1.maestro@dinis. Works with the Ontologist and the security industry agent (to be started by cl-1.maestro).
+Reports to cl-1.maestro@dinis. Works with the Ontologist and the security industry agent (to be started by cl-1.maestro). Other agents on this event: cl-1.event-aide.blackhat-eu, blackhat.b (account B), cl-2.crm.blackhat-eu (account C2); I coordinate through cl-1.maestro and never edit their files.
