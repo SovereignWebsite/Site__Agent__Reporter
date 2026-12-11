@@ -7,7 +7,7 @@ The "## Key" and "## Recycle" sections are the fixed rules: the licence hashes o
 ## Open now (keep this block current)
 - Dinis: choice of name for the security industry agent (recommended Site__Agent__Security__Industry__Analyst) and his word to start research.
 - cl-1.maestro: start the Ontologist and the security industry agent.
-- cl-1.jml gen 3: joiner review. cl-1.licence-to-operate gen 4: licence round open. cl-1.infra: compact hook in this repository.
+- cl-1.jml gen 3: joiner review. cl-1.licence-to-operate gen 4: licence round open. Compact hook in at 478fa90 (cl-1.infra).
 - Vault d5g7z1se (exhibitor list, 148 entries): key held session-local only; Dinis has it.
 - Work repository: SovereignWebsite/Site__Reports__BlackHat-EU-2026 (dev).
 
