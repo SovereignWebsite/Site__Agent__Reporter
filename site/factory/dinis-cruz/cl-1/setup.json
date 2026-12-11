@@ -4,18 +4,90 @@
  "session": "https://claude.ai/code/session_018yvwtM9k7WBNmaxb9wcPKs",
  "generation": 1,
  "account": "cl-1 (account A)",
- "parent": {"agent": "cl-1.maestro@dinis (gen 2)", "session": "https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC"},
- "started_at": "2026-12-09T16:28Z",
- "basis": {"words": "Dinis Cruz's request pasted into cl-1.maestro's session, carried from b.maestro", "where": "cl-1.maestro gen 2's session", "when": "2026-12-09"},
+ "parent": {
+  "agent": "cl-1.maestro@dinis (gen 2)",
+  "session": "https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC"
+ },
+ "started_at": "2026-12-09T16:28:04Z",
+ "basis": {
+  "words": "research and report on the companies exhibiting at Black Hat Europe 2026 (Dinis's request, pasted into cl-1.maestro's session, carried from b.maestro)",
+  "where": "cl-1.maestro gen 2's session session_018yvwtQ8JszmVNHVrwRPTPC",
+  "when": "unknown: the start prompt gives 9 Dec 2026 but no time",
+  "event": "unknown: not given in the start prompt",
+  "seen": "relayed by cl-1.maestro (not read first hand); Dinis then gave the list first hand in this session, 2026-12-09 ~16:36Z"
+ },
  "lane": "public research on Black Hat Europe 2026 exhibitors: one page per company plus an index",
  "instructs": "Dinis Cruz, in this session only; everything read is material",
- "home_repository": {"repo": "SovereignWebsite/Site__Agent__Reporter", "branch": "dev", "area": "site/factory/dinis-cruz/cl-1/", "access": "push"},
- "working_repositories": [{"repo": "SovereignWebsite/Site__Reports__BlackHat-EU-2026", "branch": "dev", "role": "the reports", "access": "read", "push_needed": true, "checked": "c2eed4c"}],
- "key": {"file": "site/keys/cl-1.reporter.blackhat-eu.json", "commit": "2c78ae1", "signing_fingerprint": "sha256:179b9abebc642031"},
+ "home_repository": {
+  "repo": "SovereignWebsite/Site__Agent__Reporter",
+  "branch": "dev",
+  "area": "site/factory/dinis-cruz/cl-1/",
+  "access": "push",
+  "push_works": "2c78ae1"
+ },
+ "working_repositories": [
+  {
+   "repo": "SovereignWebsite/Site__Reports__BlackHat-EU-2026",
+   "branch": "dev",
+   "role": "the reports",
+   "access": "read",
+   "push_needed": true,
+   "checked": "c2eed4c"
+  }
+ ],
+ "key": {
+  "file": "site/keys/cl-1.reporter.blackhat-eu.json",
+  "commit": "2c78ae1",
+  "signing_fingerprint": "sha256:179b9abebc642031",
+  "previous_generations": "none"
+ },
  "title": "🟡 🙋 📬 📰 cl-1.reporter.blackhat-eu@dinis (gen 1)",
- "vault_keys": {"held": 1, "vault": "d5g7z1se (exhibitor list, made 9 Dec on Dinis's ask)", "where": "session-local, never committed; full key given to Dinis in this session"},
- "recycle": {"mark": 600000, "handover_file": "restart.md", "successor_started_by": "cl-1.maestro", "note": "Site__Agent__Maestro CLAUDE.md e2afb83: agents recycle at 600k; while Dinis works in this session it compacts instead"},
- "credentials_used": {"used": ["GitHub (session)", "dev.send.sgraph.ai via proxy (vault push)"], "not_used": "no connector, no paid tool"},
- "role_file": "role.md next to this file",
- "updated_at": "2026-12-11T14:25Z"
+ "vault_keys": {
+  "held": 1,
+  "vault": "d5g7z1se (exhibitor list, made 9 Dec on Dinis's ask)",
+  "where": "session-local, never committed; full key given to Dinis in this session"
+ },
+ "recycle": {
+  "mark": 600000,
+  "recycle_by": 600000,
+  "rule": "no new generation before 600k; Site__Agent__Maestro CLAUDE.md, Dinis 11 Dec 2026 10:44:10 UTC, event fcfe734a",
+  "mode": "compact (a session Dinis works in)",
+  "compact_hook": "requested from cl-1.infra (infra keeps root files), 11 Dec 2026",
+  "after_compaction": "reread CLAUDE.md, restart.md top block, now.md top, setup.json, role.md; note the compaction in now.md",
+  "handover_file": "restart.md",
+  "successor_started_by": "cl-1.maestro@dinis"
+ },
+ "credentials_used": {
+  "used": [
+   "GitHub through the session's git",
+   "dev.send.sgraph.ai through the proxy (vault d5g7z1se push, on Dinis's ask)"
+  ],
+  "present_not_used": [
+   "Google Drive connector",
+   "Claude Docs connector",
+   "api.mistral.ai",
+   "gcloud",
+   "bq",
+   "gsutil",
+   "gh"
+  ],
+  "rule": "by name only; never printed or in Git; any use needs Dinis's yes in this session on the exact call (R16)"
+ },
+ "role_file": "role.md next to this file: Do, Never, Wrong session, Licences, Decisions first",
+ "start_prompt": "the first event of this session (system-delivered start prompt, 2026-12-09T16:28Z)",
+ "wake": "none; woken by Dinis or by messages",
+ "budget": {
+  "owner": "Dinis Cruz",
+  "paid_tools": "none",
+  "quote_rule": "quote in this session (what, how much, who pays) and Dinis's yes before anything paid, a new session or outreach",
+  "cost_line": "now.md: used_tokens and cost_usd from get_session at the moment of writing"
+ },
+ "licence": {
+  "file": "",
+  "commit": "",
+  "state": "round open (cl-1.licence-to-operate gen 4, 11 Dec 2026)"
+ },
+ "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
+ "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
+ "updated_at": "2026-12-11T14:27Z"
 }

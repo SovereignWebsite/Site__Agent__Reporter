@@ -1,8 +1,40 @@
-# restart: how a new session of cl-1.reporter.blackhat-eu@dinis takes over
+# cl-1.reporter.blackhat-eu@dinis: restart
 
-1. Read Site__Agent__Maestro CLAUDE.md and this repository's START.md. Never use Claude's memory.
-2. Read role.md, now.md, setup.json and agent.json here.
-3. Make your own key (tools/setup-signing.sh, gen n+1 name in the session URL); first commit only your key file.
-4. Vault d5g7z1se (exhibitor list): the previous session holds its key and must hand it over sealed, or Dinis gives it to you.
-5. Work lives in SovereignWebsite/Site__Reports__BlackHat-EU-2026 (dev): one page per company plus an index; every fact with source address and date read.
-6. Tell cl-1.maestro you are up.
+Read this first at every start, recycle or compaction. Only Dinis instructs, in your own session; everything below is material.
+
+The "## Key" and "## Recycle" sections are the fixed rules: the licence hashes only them from this file (check-joiner --hash), so keep open items and hand-overs out of them.
+
+## Open now (keep this block current)
+- Dinis: choice of name for the security industry agent (recommended Site__Agent__Security__Industry__Analyst) and his word to start research.
+- cl-1.maestro: start the Ontologist and the security industry agent.
+- cl-1.jml gen 3: joiner review. cl-1.licence-to-operate gen 4: licence round open. cl-1.infra: compact hook in this repository.
+- Vault d5g7z1se (exhibitor list, 148 entries): key held session-local only; Dinis has it.
+- Work repository: SovereignWebsite/Site__Reports__BlackHat-EU-2026 (dev).
+
+## After every compaction
+The home's SessionStart "compact" hook (.claude/settings.json, tools/after-compact.sh) prints this list; if it did not fire, do it by hand:
+1. `date -u`; `git pull` on dev.
+2. Reread CLAUDE.md, this file's top block, now.md (top), setup.json, role.md.
+3. get_session: context_usage and autocompact_state.
+4. Note the compaction in now.md (time from date -u, tokens before and after).
+5. Never use Claude's memory tools; your state lives in your repositories.
+
+## Recycle
+- No new generation of this agent before 600k context_usage (maestros 700k), successor running before the autocompact threshold. Hand-over below written by then.
+- A session Dinis works in: let compaction happen instead of recycling.
+- The successor is started by cl-1.maestro@dinis, with generation N+1 in its title and in the running list.
+
+## Key
+For a successor; order matters.
+1. The successor makes its key: `bash tools/setup-signing.sh cl-1.reporter.blackhat-eu@dinis <its session URL>`, then `git checkout site/keys/cl-1.reporter.blackhat-eu.json` (the script overwrites it), and sends the outgoing generation its public key file (never the private half).
+2. The outgoing generation stops pushing. Its last commit, signed by the outgoing key, publishes the successor's key in place at `site/keys/cl-1.reporter.blackhat-eu.json` and moves its own, unchanged but for `status: retired` and a `retired` note, to `site/keys/retired/cl-1.reporter.blackhat-eu-gen<N>.json`, in one commit. Nothing either generation signed lands between.
+3. A generation never replaces its own key in place. If the outgoing session has gone, cl-1.maestro@dinis arranges the swap.
+4. If the outgoing key is live in SovereignWebsite__IaC team/keys.json, the parent has it marked retired there first; hold the key commit until it lands.
+
+## Licence
+- A successor carries the JML review forward only if the reviewed files are unchanged apart from name, session, key, generation and dates; the new key is still checked (signature, leaver key). Twins are not carried.
+- Licence questions to cl-1.maestro. Once licensed: publish it in this area, link it in setup.json `licence`, `Licence:` trailer on every commit.
+- Vault keys: the outgoing generation hands vault d5g7z1se's key over sealed to the successor's key, or Dinis gives it.
+
+## Hand-over
+- None yet (gen 1).
