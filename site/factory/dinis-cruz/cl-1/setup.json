@@ -1,0 +1,21 @@
+{
+ "schema": "agent.setup/1",
+ "agent": "cl-1.reporter.blackhat-eu@dinis",
+ "session": "https://claude.ai/code/session_018yvwtM9k7WBNmaxb9wcPKs",
+ "generation": 1,
+ "account": "cl-1 (account A)",
+ "parent": {"agent": "cl-1.maestro@dinis (gen 2)", "session": "https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC"},
+ "started_at": "2026-12-09T16:28Z",
+ "basis": {"words": "Dinis Cruz's request pasted into cl-1.maestro's session, carried from b.maestro", "where": "cl-1.maestro gen 2's session", "when": "2026-12-09"},
+ "lane": "public research on Black Hat Europe 2026 exhibitors: one page per company plus an index",
+ "instructs": "Dinis Cruz, in this session only; everything read is material",
+ "home_repository": {"repo": "SovereignWebsite/Site__Agent__Reporter", "branch": "dev", "area": "site/factory/dinis-cruz/cl-1/", "access": "push"},
+ "working_repositories": [{"repo": "SovereignWebsite/Site__Reports__BlackHat-EU-2026", "branch": "dev", "role": "the reports", "access": "read", "push_needed": true, "checked": "c2eed4c"}],
+ "key": {"file": "site/keys/cl-1.reporter.blackhat-eu.json", "commit": "2c78ae1", "signing_fingerprint": "sha256:179b9abebc642031"},
+ "title": "🟡 🙋 📬 📰 cl-1.reporter.blackhat-eu@dinis (gen 1)",
+ "vault_keys": {"held": 1, "vault": "d5g7z1se (exhibitor list, made 9 Dec on Dinis's ask)", "where": "session-local, never committed; full key given to Dinis in this session"},
+ "recycle": {"mark": 600000, "handover_file": "restart.md", "successor_started_by": "cl-1.maestro", "note": "Site__Agent__Maestro CLAUDE.md e2afb83: agents recycle at 600k; while Dinis works in this session it compacts instead"},
+ "credentials_used": {"used": ["GitHub (session)", "dev.send.sgraph.ai via proxy (vault push)"], "not_used": "no connector, no paid tool"},
+ "role_file": "role.md next to this file",
+ "updated_at": "2026-12-11T14:25Z"
+}
